@@ -2,7 +2,7 @@
   "htmlLang": "en",
   "meta": {
     "title": "Gerard Cabot Agustín | Portfolio",
-    "description": "Data scientist and software engineer specialising in predictive modelling and football recruiting analytics, based in Barcelona and open to relocation."
+    "description": "Data scientist and software engineer specialising in predictive modelling and sports analytics, mainly football recruiting and basketball tracking, based in Barcelona and open to relocation."
   },
   "nav": {
     "portfolio": "Portfolio",
@@ -14,7 +14,7 @@
     "langLabel": "Language"
   },
   "hero": {
-    "roles": "Data Scientist · Software Engineer · Football Analytics",
+    "roles": "Data Scientist · Software Engineer · Sports Analytics",
     "location": "Based in Barcelona · Open to relocation",
     "sub": "Modelling, platforms, and the occasional messy Postgres query, usually for scouts and fans behind the scenes, or for the next product release shipping under load.",
     "ctaWork": "Projects & demos",
@@ -30,7 +30,7 @@
   },
   "about": {
     "heading": "About",
-    "p1": "I am a data scientist and software engineer focused on predictive modelling and recruiting analytics in football. I care about artefacts that survive hand-off: reproducible notebooks, observable services, dashboards that scouts revisit without a fresh onboarding every Monday.",
+    "p1": "I am a data scientist and software engineer focused on predictive modelling and recruiting analytics in football, and increasingly in basketball, a sport I coached for six years. I care about artefacts that survive hand-off: reproducible notebooks, observable services, dashboards that scouts revisit without a fresh onboarding every Monday.",
     "p2Lead": "Most of my workload sits between",
     "levanteBold": "Levante UD",
     "levanteTrail": "(research collaborator on similarity-heavy scouting) and",
@@ -101,14 +101,14 @@
         "location": "Barcelona",
         "bullets": [
           "Led roster development, scouting, and substitution decisions across federated age-group programmes.",
-          "Built nimble possession and shot-tracking sheets so scouting notes rested on repeatable KPIs, not anecdotes."
+          "Built nimble possession and shot-tracking sheets so scouting notes rested on repeatable KPIs, not anecdotes: the same contested-versus-open shot question I now study with tracking data in Advantage Race."
         ]
       }
     ]
   },
   "skills": {
     "heading": "Skills & tooling",
-    "intro": "Six pillars following how I unpack a screening call: programming, quantitative foundations, modelling stacks, ingestion and platforms that survived real traffic, clickable interfaces for stakeholders, then football-specialist tooling.",
+    "intro": "Six pillars following how I unpack a screening call: programming, quantitative foundations, modelling stacks, ingestion and platforms that survived real traffic, clickable interfaces for stakeholders, then sports-analytics tooling.",
     "groups": [
       {
         "category": "Programming languages",
@@ -129,10 +129,12 @@
           "Probability theory",
           "Statistical inference",
           "Bayesian reasoning",
+          "Hierarchical Bayesian models",
           "Hypothesis framing",
           "Experiment design \u002f A-B tests",
           "Sampling uncertainty",
-          "KPI hygiene"
+          "KPI hygiene",
+          "Pre-registered validation"
         ]
       },
       {
@@ -149,6 +151,7 @@
           "Dimensionality reduction",
           "Embeddings \u002f similarity models",
           "Time-series modelling",
+          "NumPyro · JAX",
           "Model evaluation \u002f calibration"
         ]
       },
@@ -188,7 +191,7 @@
         ]
       },
       {
-        "category": "Football analytics",
+        "category": "Sports analytics",
         "items": [
           "StatsBomb",
           "Opta",
@@ -196,8 +199,11 @@
           "xG",
           "Threat \u002f xT modelling",
           "VAEP",
+          "EPV",
+          "SkillCorner tracking",
           "PySport",
-          "matplotlib · MPLSoccer"
+          "matplotlib · MPLSoccer",
+          "Basketball tracking analytics"
         ]
       }
     ]

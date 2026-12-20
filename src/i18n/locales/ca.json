@@ -2,7 +2,7 @@
   "htmlLang": "ca",
   "meta": {
     "title": "Gerard Cabot Agustín | Portfoli",
-    "description": "Científic de dades i enginyer de programari centrat en el modelatge predictiu i l’analítica de reclutament futbolístic, amb base a Barcelona i obert a la reubicació."
+    "description": "Científic de dades i enginyer de programari centrat en el modelatge predictiu i l’analítica esportiva, sobretot el reclutament futbolístic i el tracking de bàsquet, amb base a Barcelona i obert a la reubicació."
   },
   "nav": {
     "portfolio": "Portfoli",
@@ -14,7 +14,7 @@
     "langLabel": "Llengua"
   },
   "hero": {
-    "roles": "Científic de dades · Enginyer de programari · Analítica futbolística",
+    "roles": "Científic de dades · Enginyer de programari · Analítica esportiva",
     "location": "Visc a Barcelona · Obert a traslladar-me",
     "sub": "Modelatge, plataformes i, de tant en tant, alguna consulta Postgres enrevessada, normalment per a scouts i aficionats entre bambolines, o per al proper llançament de producte sota càrrega real.",
     "ctaWork": "Projectes i demos",
@@ -30,7 +30,7 @@
   },
   "about": {
     "heading": "Sobre mi",
-    "p1": "Sóc científic de dades i enginyer de programari, centrat en el modelatge predictiu i l’analítica de reclutament al futbol. M’importen els lliurables que sobreviuen al traspàs: notebooks reproduïbles, serveis observables i panells que els scouts tornen a obrir sense necessitat d’una nova formació cada dilluns.",
+    "p1": "Sóc científic de dades i enginyer de programari, centrat en el modelatge predictiu i l’analítica de reclutament al futbol, i cada cop més al bàsquet, un esport que vaig entrenar durant sis anys. M’importen els lliurables que sobreviuen al traspàs: notebooks reproduïbles, serveis observables i panells que els scouts tornen a obrir sense necessitat d’una nova formació cada dilluns.",
     "p2Lead": "Gran part de la meva feina es reparteix entre",
     "levanteBold": "Levante UD",
     "levanteTrail": "(col·laborador de recerca en scouting basat en similitud) i",
@@ -101,14 +101,14 @@
         "location": "Barcelona",
         "bullets": [
           "Direcció del desenvolupament de la plantilla, scouting i decisions de rotacions en programes federats de diverses categories.",
-          "Fulls àgils de seguiment de possessions i tirs perquè les notes de scouting es recolzessin en KPI repetibles i no en anècdotes."
+          "Fulls àgils de seguiment de possessions i tirs perquè les notes de scouting es recolzessin en KPI repetibles i no en anècdotes: la mateixa pregunta de tirs disputats contra oberts que ara estudio amb dades de tracking a Advantage Race."
         ]
       }
     ]
   },
   "skills": {
     "heading": "Competències i eines",
-    "intro": "Sis pilars, ordenats com desgranaria una trucada de selecció: programació, fonaments quantitatius, models, ingestió i plataformes que han aguantat tràfic real, interfícies que els interlocutors poden obrir i, finalment, eines específiques de futbol.",
+    "intro": "Sis pilars, ordenats com desgranaria una trucada de selecció: programació, fonaments quantitatius, models, ingestió i plataformes que han aguantat tràfic real, interfícies que els interlocutors poden obrir i, finalment, eines d’analítica esportiva.",
     "groups": [
       {
         "category": "Llenguatges de programació",
@@ -122,10 +122,12 @@
           "Teoria de la probabilitat",
           "Inferència estadística",
           "Raonament bayesià",
+          "Models bayesians jeràrquics",
           "Formulació d’hipòtesis",
           "Disseny d’experiments / tests A/B",
           "Incertesa mostral",
-          "Bones pràctiques de KPI"
+          "Bones pràctiques de KPI",
+          "Validació pre-registrada"
         ]
       },
       {
@@ -142,6 +144,7 @@
           "Reducció dimensional",
           "Embeddings · models de similitud",
           "Sèries temporals",
+          "NumPyro · JAX",
           "Avaluació i calibració de models"
         ]
       },
@@ -181,7 +184,7 @@
         ]
       },
       {
-        "category": "Analítica de futbol",
+        "category": "Analítica esportiva",
         "items": [
           "StatsBomb",
           "Opta",
@@ -189,8 +192,11 @@
           "xG",
           "Modelatge d’amenaça / xT",
           "VAEP",
+          "EPV",
+          "Tracking de SkillCorner",
           "PySport",
-          "matplotlib · MPLSoccer"
+          "matplotlib · MPLSoccer",
+          "Analítica de tracking de bàsquet"
         ]
       }
     ]

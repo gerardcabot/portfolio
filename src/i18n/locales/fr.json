@@ -2,7 +2,7 @@
   "htmlLang": "fr",
   "meta": {
     "title": "Gerard Cabot Agustín | Portfolio",
-    "description": "Data scientist et ingénieur logiciel spécialisé en modélisation prédictive et en analytique du recrutement footballistique, basé à Barcelone et ouvert à la mobilité internationale."
+    "description": "Data scientist et ingénieur logiciel spécialisé en modélisation prédictive et en analytique sportive, surtout le recrutement footballistique et le tracking en basket, basé à Barcelone et ouvert à la mobilité internationale."
   },
   "nav": {
     "portfolio": "Portfolio",
@@ -14,7 +14,7 @@
     "langLabel": "Langue"
   },
   "hero": {
-    "roles": "Data scientist · Ingénieur logiciel · Analytique football",
+    "roles": "Data scientist · Ingénieur logiciel · Analytique sportive",
     "location": "Basé à Barcelone · Ouvert à la mobilité",
     "sub": "Modélisation, plateformes et, à l’occasion, requêtes Postgres épineuses, le plus souvent pour des scouts et des fans en coulisses, ou pour la prochaine livraison produit sous charge.",
     "ctaWork": "Projets et démos",
@@ -30,7 +30,7 @@
   },
   "about": {
     "heading": "À propos",
-    "p1": "Je suis data scientist et ingénieur logiciel, spécialisé en modélisation prédictive et en analytique du recrutement dans le football. Je tiens aux livrables qui survivent à la passation : notebooks reproductibles, services observables, tableaux de bord que les scouts rouvrent sans nouvelle prise en main chaque lundi.",
+    "p1": "Je suis data scientist et ingénieur logiciel, spécialisé en modélisation prédictive et en analytique du recrutement dans le football, et de plus en plus en basket, un sport que j’ai entraîné pendant six ans. Je tiens aux livrables qui survivent à la passation : notebooks reproductibles, services observables, tableaux de bord que les scouts rouvrent sans nouvelle prise en main chaque lundi.",
     "p2Lead": "L’essentiel de mon temps se partage entre",
     "levanteBold": "Levante UD",
     "levanteTrail": "(collaborateur de recherche sur du scouting fondé sur la similarité) et",
@@ -101,14 +101,14 @@
         "location": "Barcelone",
         "bullets": [
           "Pilotage du développement de l’effectif, du scouting et des choix de rotation dans des programmes fédérés par catégories d’âge.",
-          "Création de feuilles légères de suivi de la possession et des tirs pour que les notes de scouting reposent sur des KPI reproductibles plutôt que sur des anecdotes."
+          "Création de feuilles légères de suivi de la possession et des tirs pour que les notes de scouting reposent sur des KPI reproductibles plutôt que sur des anecdotes : la même question de tirs contestés contre ouverts que j’étudie aujourd’hui avec des données de tracking dans Advantage Race."
         ]
       }
     ]
   },
   "skills": {
     "heading": "Compétences \u0026 outillage",
-    "intro": "Six piliers, dans l’ordre où je déroule un entretien de présélection : programmation, bases quantitatives, modélisation, ingestion et plateformes éprouvées en production, interfaces cliquables pour les parties prenantes, puis outils spécifiques au football.",
+    "intro": "Six piliers, dans l’ordre où je déroule un entretien de présélection : programmation, bases quantitatives, modélisation, ingestion et plateformes éprouvées en production, interfaces cliquables pour les parties prenantes, puis outils d’analytique sportive.",
     "groups": [
       {
         "category": "Langages de programmation",
@@ -122,10 +122,12 @@
           "Théorie des probabilités",
           "Inférence statistique",
           "Raisonnement bayésien",
+          "Modèles bayésiens hiérarchiques",
           "Formulation d’hypothèses",
           "Conception d’expériences / tests A/B",
           "Incertitude d’échantillonnage",
-          "Hygiène des KPI"
+          "Hygiène des KPI",
+          "Validation préenregistrée"
         ]
       },
       {
@@ -142,6 +144,7 @@
           "Réduction dimensionnelle",
           "Embeddings \u002f modèles de similarité",
           "Séries temporelles",
+          "NumPyro · JAX",
           "Évaluation \u002f calibration"
         ]
       },
@@ -181,7 +184,7 @@
         ]
       },
       {
-        "category": "Analytique football",
+        "category": "Analytique sportive",
         "items": [
           "StatsBomb",
           "Opta",
@@ -189,8 +192,11 @@
           "xG",
           "Modélisation de la menace / xT",
           "VAEP",
+          "EPV",
+          "Tracking SkillCorner",
           "PySport",
-          "matplotlib · MPLSoccer"
+          "matplotlib · MPLSoccer",
+          "Analytique de tracking en basket"
         ]
       }
     ]
