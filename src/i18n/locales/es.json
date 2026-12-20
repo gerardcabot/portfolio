@@ -226,8 +226,8 @@
       },
       {
         "title": "Stars of the Future",
-        "description": "Stack automatizado de scouting de mi tesis en la UPF (Excellent with Honours): KPIs de StatsBomb, XGBoost para jóvenes promesas de LaLiga y servicios Flask + React desplegados para comparaciones en vivo.",
-        "highlight": "",
+        "description": "Stack automatizado de scouting de mi tesis en la UPF: KPIs de StatsBomb, XGBoost para jóvenes promesas de LaLiga y servicios Flask + React desplegados para comparaciones en vivo.",
+        "highlight": "Trabajo de fin de grado · Matrícula de honor",
         "linkLabels": ["Demo en vivo", "GitHub", "Publicación en LinkedIn"]
       },
       {
