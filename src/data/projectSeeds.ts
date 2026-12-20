@@ -9,6 +9,23 @@ export type ProjectSeed = {
 
 export const projectSeeds: ProjectSeed[] = [
   {
+    tags: ["NumPyro", "Bayesian modelling", "SkillCorner tracking", "Basketball analytics"],
+    primaryUrl: "https://advantage-race.streamlit.app",
+    links: [
+      { url: "https://advantage-race.streamlit.app", icon: "demo" },
+      { url: "https://github.com/gerardcabot/advantage-race", icon: "github" },
+      { url: "https://youtu.be/W5zjc4Bzbkk", icon: "video" },
+    ],
+  },
+  {
+    tags: ["Python", "scikit-learn", "SkillCorner tracking", "Football analytics"],
+    primaryUrl: "https://github.com/gerardcabot/the-pass-you-didnt-make",
+    links: [
+      { url: "https://youtu.be/T1Arj7kcxyA", icon: "video" },
+      { url: "https://github.com/gerardcabot/the-pass-you-didnt-make", icon: "github" },
+    ],
+  },
+  {
     tags: ["Graph neural networks", "GATv2", "StatsBomb 360", "Scouting"],
     primaryUrl:
       "https://www.linkedin.com/posts/gerard-cabot_footballanalytics-scouting-statsbomb-ugcPost-7520530194827313154-ZaC1/",

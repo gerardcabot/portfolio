@@ -197,8 +197,27 @@
   },
   "projects": {
     "heading": "Projets",
-    "intro": "Trois réalisations dont on me parle encore : un outil de scouting privé conçu avec le Levante UD, mon mémoire de fin d’études avec mention et un défi de détection d’anomalies sur des compteurs d’eau intelligents métropolitains.",
+    "intro": "Cinq réalisations : deux participations open source à la SkillCorner x PySport Analytics Cup 2.0, un outil de scouting privé conçu avec le Levante UD, mon mémoire de fin d’études avec mention et un défi de détection d’anomalies sur des compteurs d’eau intelligents métropolitains.",
     "cards": [
+      {
+        "title": "Advantage Race",
+        "description": "Combien de temps dure l’espace d’un joueur quand il reçoit le ballon, quelles décisions prend-il tant qu’il reste ouvert et que vaut-il en points ? Une courbe de fermeture bayésienne hiérarchique (NumPyro) sur le tracking ouvert de SkillCorner de 10 matchs d’ACB 2025-26 (3 411 réceptions) : la distance au défenseur diminue de moitié en 0,56 s [0,53 ; 0,59], et un tir à trois points non contesté va avec +0,130 point par tir [0,083 ; 0,179] par rapport à un tir contesté du même tireur. Règles préenregistrées, validation leave-one-game-out et limites déclarées : aucun coût d’une décision tardive n’est détecté, mais avec 10 matchs on ne peut pas écarter un coût de 0,05 point par seconde.",
+        "highlight": "Soumis · SkillCorner x PySport Analytics Cup 2.0",
+        "linkLabels": [
+          "Démo en ligne",
+          "GitHub",
+          "Vidéo"
+        ]
+      },
+      {
+        "title": "The Pass You Didn't Make",
+        "description": "Évalue le choix du passeur, pas la passe réalisée. À chaque passe en jeu ouvert, je reconstruis la passe vers chaque coéquipier, j’estime sa probabilité d’arriver (physique du vol du ballon, arrivée des joueurs et temps de rotation du passeur) et sa valeur (une valeur d’état distillée de l’EPV de SkillCorner), puis je compare la passe choisie à la meilleure pour un passeur moyen ou pour un entraîneur qui veut de la progression ou un receveur libre. Données ouvertes de SkillCorner, 15 572 passes de l’A-League ; AUC hors match 0,905, égale à l’xPass de SkillCorner. 18 scores de décision de joueur sur 100 excluent la moyenne et aucun ne survit à la correction : je montre des intervalles, jamais un classement.",
+        "highlight": "Soumis · SkillCorner x PySport Analytics Cup 2.0",
+        "linkLabels": [
+          "Vidéo",
+          "GitHub"
+        ]
+      },
       {
         "title": "Decision Twins",
         "description": "Outil de scouting privé conçu avec le Levante UD pour trouver les joueurs qui prennent la même décision de passe dans la même situation. Un réseau de neurones sur graphes (GATv2) lit chaque passe avec le contexte StatsBomb 360 ; les critères de succès ont été fixés avant de voir les résultats et les listes de jumeaux ont mieux prédit les décisions sur des matchs non vus qu’une référence fondée sur la similarité de contexte.",

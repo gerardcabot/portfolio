@@ -197,8 +197,27 @@
   },
   "projects": {
     "heading": "Projectes",
-    "intro": "Tres projectes dels quals encara se sent a parlar: una eina privada de scouting creada amb el Levante UD, un treball de final de grau amb matrícula d’honor i un repte de detecció d’anomalies en comptadors d’aigua intel·ligents de l’àrea metropolitana.",
+    "intro": "Cinc projectes: dues participacions de codi obert a la SkillCorner x PySport Analytics Cup 2.0, una eina privada de scouting creada amb el Levante UD, un treball de final de grau amb matrícula d’honor i un repte de detecció d’anomalies en comptadors d’aigua intel·ligents de l’àrea metropolitana.",
     "cards": [
+      {
+        "title": "Advantage Race",
+        "description": "Quant dura l’espai d’un jugador un cop rep la pilota, quines decisions pren mentre encara és obert i què val en punts? Una corba de tancament bayesiana jeràrquica (NumPyro) sobre el tracking obert de SkillCorner de 10 partits de l’ACB 2025-26 (3.411 recepcions): la distància al defensor es redueix a la meitat en 0,56 s [0,53; 0,59], i un triple no disputat va associat a +0,130 punts per tir [0,083; 0,179] respecte a un de disputat del mateix tirador. Regles pre-registrades, validació leave-one-game-out i límits declarats: no es detecta cap cost de decidir més tard, però amb 10 partits no se’n pot descartar un de 0,05 punts per segon.",
+        "highlight": "Presentat · SkillCorner x PySport Analytics Cup 2.0",
+        "linkLabels": [
+          "Demo en directe",
+          "GitHub",
+          "Vídeo"
+        ]
+      },
+      {
+        "title": "The Pass You Didn't Make",
+        "description": "Avalua l’elecció del passador, no la passada feta. A cada passada en joc obert reconstrueixo la passada cap a cada company, n’estimo la probabilitat d’arribar (física del vol de la pilota, arribada dels jugadors i temps de gir del passador) i el valor (un valor d’estat destil·lat de l’EPV de SkillCorner), i comparo la passada triada amb la millor per a un passador mitjà o per a un entrenador que vol progressió o un receptor lliure. Dades obertes de SkillCorner, 15.572 passades de l’A-League; AUC fora de partit 0,905, igual que l’xPass de SkillCorner. 18 de 100 puntuacions de decisió de jugador exclouen la mitjana i cap sobreviu a la correcció, així que mostro intervals i mai un rànquing.",
+        "highlight": "Presentat · SkillCorner x PySport Analytics Cup 2.0",
+        "linkLabels": [
+          "Vídeo",
+          "GitHub"
+        ]
+      },
       {
         "title": "Decision Twins",
         "description": "Eina privada de scouting creada amb el Levante UD per trobar jugadors que prenen la mateixa decisió de passada en la mateixa situació. Una xarxa neuronal de grafs (GATv2) llegeix cada passada amb el context de StatsBomb 360; els criteris d’èxit es van fixar abans de veure resultats i les llistes de bessons van predir millor les decisions en partits no vistos que una referència basada en similitud de context.",
