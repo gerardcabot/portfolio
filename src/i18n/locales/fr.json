@@ -101,7 +101,7 @@
         "location": "Barcelone",
         "bullets": [
           "Pilotage du développement de l’effectif, du scouting et des choix de rotation dans des programmes fédérés par catégories d’âge.",
-          "Création de feuilles légères de suivi de la possession et des tirs pour que les notes de scouting reposent sur des KPI reproductibles plutôt que sur des anecdotes : la même question de tirs contestés contre ouverts que j’étudie aujourd’hui avec des données de tracking dans Advantage Race."
+          "Création de feuilles légères de suivi de la possession et des tirs pour que les notes de scouting reposent sur des KPI reproductibles plutôt que sur des anecdotes : la même question de tirs contestés et de tirs ouverts que j’étudie aujourd’hui avec des données de tracking dans Advantage Race."
         ]
       }
     ]
@@ -207,7 +207,7 @@
     "cards": [
       {
         "title": "Advantage Race",
-        "description": "Combien de temps dure l’espace d’un joueur quand il reçoit le ballon, quelles décisions prend-il tant qu’il reste ouvert et que vaut-il en points ? Une courbe de fermeture bayésienne hiérarchique (NumPyro) sur le tracking ouvert de SkillCorner de 10 matchs d’ACB 2025-26 (3 411 réceptions) : la distance au défenseur diminue de moitié en 0,56 s [0,53 ; 0,59], et un tir à trois points non contesté va avec +0,130 point par tir [0,083 ; 0,179] par rapport à un tir contesté du même tireur. Règles préenregistrées, validation leave-one-game-out et limites déclarées : aucun coût d’une décision tardive n’est détecté, mais avec 10 matchs on ne peut pas écarter un coût de 0,05 point par seconde.",
+        "description": "Combien de temps dure l’espace d’un joueur quand il reçoit le ballon, quelles décisions prend-il tant qu’il reste ouvert et que vaut-il en points ? Une courbe de fermeture bayésienne hiérarchique (NumPyro) sur le tracking ouvert de SkillCorner de 10 matchs de l’ACB 2025-26 (3 411 réceptions) : la distance au défenseur diminue de moitié en 0,56 s [0,53 ; 0,59], et un tir à trois points non contesté est associé à +0,130 point par tir [0,083 ; 0,179] par rapport à un tir contesté du même tireur. Règles préenregistrées, validation leave-one-game-out et limites déclarées : aucun coût d’une décision tardive n’est détecté, mais avec 10 matchs on ne peut pas écarter un coût de 0,05 point par seconde.",
         "highlight": "Soumis · SkillCorner x PySport Analytics Cup 2.0",
         "linkLabels": [
           "Démo en ligne",
@@ -217,7 +217,7 @@
       },
       {
         "title": "The Pass You Didn't Make",
-        "description": "Évalue le choix du passeur, pas la passe réalisée. À chaque passe en jeu ouvert, je reconstruis la passe vers chaque coéquipier, j’estime sa probabilité d’arriver (physique du vol du ballon, arrivée des joueurs et temps de rotation du passeur) et sa valeur (une valeur d’état distillée de l’EPV de SkillCorner), puis je compare la passe choisie à la meilleure pour un passeur moyen ou pour un entraîneur qui veut de la progression ou un receveur libre. Données ouvertes de SkillCorner, 15 572 passes de l’A-League ; AUC hors match 0,905, égale à l’xPass de SkillCorner. 18 scores de décision de joueur sur 100 excluent la moyenne et aucun ne survit à la correction : je montre des intervalles, jamais un classement.",
+        "description": "Évalue le choix du passeur, pas la passe réalisée. À chaque passe en jeu ouvert, je reconstruis la passe vers chaque coéquipier, j’estime sa probabilité d’arriver (physique du vol du ballon, arrivée des joueurs et temps de rotation du passeur) et sa valeur (une valeur d’état distillée de l’EPV de SkillCorner), puis je compare la passe choisie à la meilleure pour un passeur moyen ou pour un entraîneur qui veut de la progression ou un receveur libre. Données ouvertes de SkillCorner, 15 572 passes de l’A-League ; AUC 0,905 sur des matchs non vus, égale à l’xPass de SkillCorner. 18 intervalles de score de décision de joueur sur 100 excluent la moyenne et aucun ne survit à la correction pour comparaisons multiples : je montre des intervalles, jamais un classement.",
         "highlight": "Soumis · SkillCorner x PySport Analytics Cup 2.0",
         "linkLabels": [
           "Vidéo",

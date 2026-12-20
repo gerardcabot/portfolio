@@ -214,7 +214,7 @@
     "cards": [
       {
         "title": "Advantage Race",
-        "description": "How long does a player's open space last once they catch the ball, which decisions does he make while it is still open, and what is it worth in points? A hierarchical Bayesian closing curve (NumPyro) on SkillCorner open tracking of 10 ACB 2025-26 games (3,411 catches): the gap to the defender halves in 0.56 s [0.53; 0.59], and an uncontested three goes with +0.130 points per shot [0.083; 0.179] against a contested one by the same shooter. Pre-registered rules, leave-one-game-out validation and stated limits: no cost of deciding later is detected, but 0.05 points per second cannot be ruled out with 10 games.",
+        "description": "How long does a player's open space last once they catch the ball, which decisions do they make while it is still open, and what is it worth in points? A hierarchical Bayesian closing curve (NumPyro) on SkillCorner open tracking of 10 ACB 2025-26 games (3,411 catches): the gap to the defender halves in 0.56 s [0.53; 0.59], and an uncontested three goes with +0.130 points per shot [0.083; 0.179] against a contested one by the same shooter. Pre-registered rules, leave-one-game-out validation and stated limits: no cost of deciding later is detected, but 0.05 points per second cannot be ruled out with 10 games.",
         "highlight": "Submitted · SkillCorner x PySport Analytics Cup 2.0",
         "linkLabels": [
           "Live demo",
@@ -224,7 +224,7 @@
       },
       {
         "title": "The Pass You Didn't Make",
-        "description": "Grades the passer's choice, not the pass made. At every open-play pass I rebuild the pass to each teammate, estimate its chance of arriving (ball-flight physics, player arrival and the passer's turn time) and its worth (a state value distilled from SkillCorner EPV), and compare the chosen pass with the best one for an average passer or for a coach who wants progress or a free receiver. SkillCorner open data, 15,572 A-League passes; out-of-match AUC 0.905, equal to SkillCorner xPass. 18 of 100 player decision scores exclude the mean and none survives correction, so I show intervals, never a ranking.",
+        "description": "Grades the passer's choice, not the pass made. At every open-play pass I rebuild the pass to each teammate, estimate its chance of arriving (ball-flight physics, player arrival and the passer's turn time) and its worth (a state value distilled from SkillCorner EPV), and compare the chosen pass with the best one for an average passer or for a coach who wants progress or a free receiver. SkillCorner open data, 15,572 A-League passes; AUC 0.905 on unseen matches, equal to SkillCorner xPass. 18 of 100 player decision-score intervals exclude the mean and none survives multiple-comparison correction, so I show intervals, never a ranking.",
         "highlight": "Submitted · SkillCorner x PySport Analytics Cup 2.0",
         "linkLabels": [
           "Video",
