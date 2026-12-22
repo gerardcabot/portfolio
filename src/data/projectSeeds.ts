@@ -15,6 +15,10 @@ export const projectSeeds: ProjectSeed[] = [
       { url: "https://advantage-race.streamlit.app", icon: "demo" },
       { url: "https://github.com/gerardcabot/advantage-race", icon: "github" },
       { url: "https://youtu.be/W5zjc4Bzbkk", icon: "video" },
+      {
+        url: "https://www.linkedin.com/posts/gerard-cabot_basketball-sportsanalytics-datascience-ugcPost-7540366675901071360-z28z/",
+        icon: "linkedin",
+      },
     ],
   },
   {
